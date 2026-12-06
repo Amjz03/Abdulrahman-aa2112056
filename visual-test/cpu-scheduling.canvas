@@ -1,0 +1,447 @@
+{
+ "nodes": [
+  {
+   "id": "a1b2c3d40001",
+   "type": "text",
+   "x": -150,
+   "y": -60,
+   "width": 300,
+   "height": 120,
+   "text": "# CPU Scheduling\nPicking which ready process runs next",
+   "color": "6"
+  },
+  {
+   "id": "a1b2c3d40002",
+   "type": "text",
+   "x": 350,
+   "y": -395.0,
+   "width": 300,
+   "height": 100,
+   "text": "## FCFS\nFirst-Come First-Served",
+   "color": "4"
+  },
+  {
+   "id": "a1b2c3d40004",
+   "type": "text",
+   "x": 730,
+   "y": -450,
+   "width": 340,
+   "height": 60,
+   "text": "Non-preemptive, FIFO queue"
+  },
+  {
+   "id": "a1b2c3d40006",
+   "type": "text",
+   "x": 730,
+   "y": -380,
+   "width": 340,
+   "height": 60,
+   "text": "\u2705 Simple, fair by arrival"
+  },
+  {
+   "id": "a1b2c3d40008",
+   "type": "text",
+   "x": 730,
+   "y": -310,
+   "width": 340,
+   "height": 60,
+   "text": "\u274c Convoy effect: short jobs wait behind long ones"
+  },
+  {
+   "id": "a1b2c3d4000a",
+   "type": "text",
+   "x": 350,
+   "y": -125.0,
+   "width": 300,
+   "height": 100,
+   "text": "## SJF\nShortest Job First",
+   "color": "4"
+  },
+  {
+   "id": "a1b2c3d4000c",
+   "type": "text",
+   "x": 730,
+   "y": -180,
+   "width": 340,
+   "height": 60,
+   "text": "Non-preemptive: shortest next CPU burst"
+  },
+  {
+   "id": "a1b2c3d4000e",
+   "type": "text",
+   "x": 730,
+   "y": -110,
+   "width": 340,
+   "height": 60,
+   "text": "\u2705 Optimal average waiting time"
+  },
+  {
+   "id": "a1b2c3d40010",
+   "type": "text",
+   "x": 730,
+   "y": -40,
+   "width": 340,
+   "height": 60,
+   "text": "\u274c Burst length must be predicted; starvation"
+  },
+  {
+   "id": "a1b2c3d40012",
+   "type": "text",
+   "x": 350,
+   "y": 145.0,
+   "width": 300,
+   "height": 100,
+   "text": "## SRTF\nShortest Remaining Time First",
+   "color": "4"
+  },
+  {
+   "id": "a1b2c3d40014",
+   "type": "text",
+   "x": 730,
+   "y": 90,
+   "width": 340,
+   "height": 60,
+   "text": "Preemptive SJF"
+  },
+  {
+   "id": "a1b2c3d40016",
+   "type": "text",
+   "x": 730,
+   "y": 160,
+   "width": 340,
+   "height": 60,
+   "text": "\u2705 Even lower average waiting time"
+  },
+  {
+   "id": "a1b2c3d40018",
+   "type": "text",
+   "x": 730,
+   "y": 230,
+   "width": 340,
+   "height": 60,
+   "text": "\u274c More context switches; starvation"
+  },
+  {
+   "id": "a1b2c3d4001a",
+   "type": "text",
+   "x": -650,
+   "y": -395.0,
+   "width": 300,
+   "height": 100,
+   "text": "## Priority",
+   "color": "3"
+  },
+  {
+   "id": "a1b2c3d4001c",
+   "type": "text",
+   "x": -1070,
+   "y": -450,
+   "width": 340,
+   "height": 60,
+   "text": "Preemptive or not; lowest number = highest priority"
+  },
+  {
+   "id": "a1b2c3d4001e",
+   "type": "text",
+   "x": -1070,
+   "y": -380,
+   "width": 340,
+   "height": 60,
+   "text": "\u2705 Handles important jobs first"
+  },
+  {
+   "id": "a1b2c3d40020",
+   "type": "text",
+   "x": -1070,
+   "y": -310,
+   "width": 340,
+   "height": 60,
+   "text": "\u274c Starvation \u2192 fix with aging"
+  },
+  {
+   "id": "a1b2c3d40022",
+   "type": "text",
+   "x": -650,
+   "y": -125.0,
+   "width": 300,
+   "height": 100,
+   "text": "## Round Robin",
+   "color": "3"
+  },
+  {
+   "id": "a1b2c3d40024",
+   "type": "text",
+   "x": -1070,
+   "y": -180,
+   "width": 340,
+   "height": 60,
+   "text": "Preemptive with time quantum q"
+  },
+  {
+   "id": "a1b2c3d40026",
+   "type": "text",
+   "x": -1070,
+   "y": -110,
+   "width": 340,
+   "height": 60,
+   "text": "\u2705 Good response time, fair, no starvation"
+  },
+  {
+   "id": "a1b2c3d40028",
+   "type": "text",
+   "x": -1070,
+   "y": -40,
+   "width": 340,
+   "height": 60,
+   "text": "\u274c q too small \u2192 overhead; q too large \u2192 FCFS"
+  },
+  {
+   "id": "a1b2c3d4002a",
+   "type": "text",
+   "x": -650,
+   "y": 180.0,
+   "width": 300,
+   "height": 100,
+   "text": "## Metrics",
+   "color": "5"
+  },
+  {
+   "id": "a1b2c3d4002c",
+   "type": "text",
+   "x": -1070,
+   "y": 90,
+   "width": 340,
+   "height": 60,
+   "text": "CPU utilization \u2191, throughput \u2191"
+  },
+  {
+   "id": "a1b2c3d4002e",
+   "type": "text",
+   "x": -1070,
+   "y": 160,
+   "width": 340,
+   "height": 60,
+   "text": "Turnaround = completion \u2212 arrival"
+  },
+  {
+   "id": "a1b2c3d40030",
+   "type": "text",
+   "x": -1070,
+   "y": 230,
+   "width": 340,
+   "height": 60,
+   "text": "Waiting = turnaround \u2212 burst"
+  },
+  {
+   "id": "a1b2c3d40032",
+   "type": "text",
+   "x": -1070,
+   "y": 300,
+   "width": 340,
+   "height": 60,
+   "text": "Response = first run \u2212 arrival"
+  }
+ ],
+ "edges": [
+  {
+   "id": "a1b2c3d40003",
+   "fromNode": "a1b2c3d40001",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40002",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40005",
+   "fromNode": "a1b2c3d40002",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40004",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40007",
+   "fromNode": "a1b2c3d40002",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40006",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40009",
+   "fromNode": "a1b2c3d40002",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40008",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4000b",
+   "fromNode": "a1b2c3d40001",
+   "fromSide": "right",
+   "toNode": "a1b2c3d4000a",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4000d",
+   "fromNode": "a1b2c3d4000a",
+   "fromSide": "right",
+   "toNode": "a1b2c3d4000c",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4000f",
+   "fromNode": "a1b2c3d4000a",
+   "fromSide": "right",
+   "toNode": "a1b2c3d4000e",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40011",
+   "fromNode": "a1b2c3d4000a",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40010",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40013",
+   "fromNode": "a1b2c3d40001",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40012",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40015",
+   "fromNode": "a1b2c3d40012",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40014",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40017",
+   "fromNode": "a1b2c3d40012",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40016",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40019",
+   "fromNode": "a1b2c3d40012",
+   "fromSide": "right",
+   "toNode": "a1b2c3d40018",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4001b",
+   "fromNode": "a1b2c3d40001",
+   "fromSide": "left",
+   "toNode": "a1b2c3d4001a",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4001d",
+   "fromNode": "a1b2c3d4001a",
+   "fromSide": "left",
+   "toNode": "a1b2c3d4001c",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4001f",
+   "fromNode": "a1b2c3d4001a",
+   "fromSide": "left",
+   "toNode": "a1b2c3d4001e",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40021",
+   "fromNode": "a1b2c3d4001a",
+   "fromSide": "left",
+   "toNode": "a1b2c3d40020",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40023",
+   "fromNode": "a1b2c3d40001",
+   "fromSide": "left",
+   "toNode": "a1b2c3d40022",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40025",
+   "fromNode": "a1b2c3d40022",
+   "fromSide": "left",
+   "toNode": "a1b2c3d40024",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40027",
+   "fromNode": "a1b2c3d40022",
+   "fromSide": "left",
+   "toNode": "a1b2c3d40026",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40029",
+   "fromNode": "a1b2c3d40022",
+   "fromSide": "left",
+   "toNode": "a1b2c3d40028",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4002b",
+   "fromNode": "a1b2c3d40001",
+   "fromSide": "left",
+   "toNode": "a1b2c3d4002a",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4002d",
+   "fromNode": "a1b2c3d4002a",
+   "fromSide": "left",
+   "toNode": "a1b2c3d4002c",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d4002f",
+   "fromNode": "a1b2c3d4002a",
+   "fromSide": "left",
+   "toNode": "a1b2c3d4002e",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40031",
+   "fromNode": "a1b2c3d4002a",
+   "fromSide": "left",
+   "toNode": "a1b2c3d40030",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "a1b2c3d40033",
+   "fromNode": "a1b2c3d4002a",
+   "fromSide": "left",
+   "toNode": "a1b2c3d40032",
+   "toSide": "right",
+   "toEnd": "arrow"
+  }
+ ]
+}
